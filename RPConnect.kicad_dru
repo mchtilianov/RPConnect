@@ -1,0 +1,8 @@
+(version 1)
+(rule "Ignore clearance inside RP2350 Debug"
+   (condition "A.insideArea('U2')")
+   (constraint clearance (min 0.12mm)))
+
+(rule "Ignore clearance inside RP2350 Main"
+   (condition "A.insideArea('U5')")
+   (constraint clearance (min 0.12mm)))
